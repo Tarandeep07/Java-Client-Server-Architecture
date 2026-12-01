@@ -1,0 +1,5 @@
+Java Client-Server Architecture demonstrates TCP communication using Java Socket Programming.
+Multithreading allows servers to handle multiple client connections concurrently.
+Thread pools improve resource management by reusing a fixed number of worker threads.
+Java I/O streams enable efficient reading and transmission of file contents.
+Understanding concurrency is essential for building scalable backend applications.
